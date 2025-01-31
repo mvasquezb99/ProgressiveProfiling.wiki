@@ -8,9 +8,11 @@
 ### Team and Roles  
 | Name | Role | Responsibilities |
 |------|------|----------------|
-| **Nombre 1** | **Rol** | **Responsabilidad** |
-| **Nombre 2** | **Rol** | **Responsabilidad** |
-| **Nombre 3** | **Rol** | **Responsabilidad** |
+| ** ** | **Rol** | **Responsabilidad** |
+| ** ** | **Rol** | **Responsabilidad** |
+| ** ** | **Rol** | **Responsabilidad** |
+| ** ** | **Rol** | **Responsabilidad** |
+| ** ** | **Rol** | **Responsabilidad** |
 
 ### Target Audience and Context  
 
