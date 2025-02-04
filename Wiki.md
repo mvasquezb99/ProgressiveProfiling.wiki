@@ -21,8 +21,7 @@ This page works as the repository for all the gathered information from each wee
 
 
 # Weekly 1
-## Period of time
-
+> 03/02/25 - 9/02/25
 ## What did we do last week?
 Since this is the first official week of work after selecting the problem, this section is not applicable.
 
@@ -34,6 +33,8 @@ This meeting gave the team a better understanding of the problem and led everyon
 ## Did we have any problems?
 
 ## What are we going to do next week?
+Sprint 0 is due next week, so we plan to meet with our Product Owner again on Monday to present the design, ideas, and planning we’ve completed for this sprint, as well as to share what we have prepared for the next sprint.
 
+After that, once we’ve applied all the corrections from the previous sprint, we will focus on addressing any mistakes we may have made and dedicate more effort to beginning the development of the various functional requirements outlined in the project’s backlog.
 
 <br>
