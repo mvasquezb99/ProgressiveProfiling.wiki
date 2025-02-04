@@ -21,15 +21,19 @@ This page works as the repository for all the gathered information from each wee
 
 
 # Weekly 1
-## Period of Time
+## Period of time
 
-## What Did You Do Last Week?
+## What did we do last week?
+Since this is the first official week of work after selecting the problem, this section is not applicable.
 
-> Tomás Pineda
-- 
-## Did You Have any Problems?
+## What did we do this week?
+This week, we had the initial meeting with our product owner, where we focused on clarifying and identifying the core of the problem in order to start planning the solution design and the next steps of development in the following iteration. The product owner suggested technologies and software that align with MAGNETO's workflow and architecture for us to research during this sprint.
 
-## What are You Going to Do Next Week?
+This meeting gave the team a better understanding of the problem and led everyone to start their Sprint 0 duties.
+      
+## Did we have any problems?
+
+## What are we going to do next week?
 
 
 <br>
