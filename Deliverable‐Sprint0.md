@@ -8,7 +8,7 @@
 ### Team and Roles  
 | Name | Role | Responsibilities |
 |------|------|----------------|
-| **Tomas Pineda ** | **Scrum master** | **Facilitates agile processes and ensures team collaboration.** |
+| **Tomas Pineda** | **Scrum master** | **Facilitates agile processes and ensures team collaboration.** |
 | ** ** | **Rol** | **Responsabilidad** |
 | ** ** | **Rol** | **Responsabilidad** |
 | ** ** | **Rol** | **Responsabilidad** |
