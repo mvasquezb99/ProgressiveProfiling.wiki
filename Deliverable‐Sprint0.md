@@ -9,10 +9,10 @@
 | Name | Role | Responsibilities |
 |------|------|----------------|
 | **Tomas Pineda** | **Scrum master** | **Facilitates agile processes and ensures team collaboration.** |
-| ** ** | **Rol** | **Responsabilidad** |
-| ** ** | **Rol** | **Responsabilidad** |
-| ** ** | **Rol** | **Responsabilidad** |
-| ** ** | **Rol** | **Responsabilidad** |
+| **Emanuel Patiño** | **Product Designer** | **Creates designs, prototypes, and defines product aesthetics.** |
+| **Esteban Muriel** | **Architect** | **Designs system architecture, ensures scalability, and sets technical standards.** |
+| **Miguel Vasquez** | **UX** | **Enhances user experience through research, wireframing, and usability testing.** |
+| **Manuel Villegas** | **Tester** | **Identifies bugs, validates functionality, and ensures software quality.** |
 
 ### Target Audience and Context  
 
