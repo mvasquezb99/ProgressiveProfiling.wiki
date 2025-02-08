@@ -30,8 +30,6 @@ This week, we had the initial meeting with our product owner, where we focused o
 
 This meeting gave the team a better understanding of the problem and led everyone to start their Sprint 0 duties.
       
-## Did we have any problems?
-
 ## What are we going to do next week?
 Sprint 0 is due next week, so we plan to meet with our Product Owner again on Monday to present the design, ideas, and planning we’ve completed for this sprint, as well as to share what we have prepared for the next sprint.
 
