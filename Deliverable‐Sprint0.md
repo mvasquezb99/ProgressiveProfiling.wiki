@@ -3,7 +3,13 @@
 ## Section 1: Introduction  
 
 ### Problem Description and Software Solution  
- 
+
+When a candidate enters Magneto for a job opportunity, they can select many options. According to Ocupacol, there are more than 678 occupational profile records, and users often do not know which one they belong to. Additionally, the process of collecting information about the candidate becomes tedious, leading many users to leave their profiles incomplete and abandon the selection process.
+
+To address this, we propose a model for Magneto that refines candidates professional profiles using progressive profiling techniques and data analysis. This will enhance the user experience and make job searches more effective.
+
+To achieve this, a software solution will be designed to begin profiling users from their initial registration. It will leverage strategies to ensure a seamless user experience, encouraging users to provide key information. This data will then be processed using algorithms to segment and define the professional profile of each Magneto candidate.
+
 
 ### Team and Roles  
 | Name | Role | Responsibilities |
