@@ -67,8 +67,9 @@ Our application aims not just for users to enter their information manually, but
 
 Some LinkedIn’s screens:
 
-<img src="https://github.com/user-attachments/assets/f340d84e-deda-44cd-af73-192e487f5f6a" width="300" alt="Description of Image 1">
-<img src="https://github.com/user-attachments/assets/e84a8dfd-ddc1-4065-990f-06ebd2cc07dd" width="300" alt="Description of Image 2">
+<img src="https://github.com/user-attachments/assets/f340d84e-deda-44cd-af73-192e487f5f6a" width="300" height="200" alt="Description of Image 1">
+<img src="https://github.com/user-attachments/assets/e84a8dfd-ddc1-4065-990f-06ebd2cc07dd" width="300" height="200" alt="Description of Image 2">
+
 
 
 [Amazon](https://www.amazon.com/)
@@ -79,8 +80,8 @@ However, since our goal is to create an accurate profile with the fewest number 
 
 Some Amazon’s screens:
 
-<img src="https://github.com/user-attachments/assets/3f003245-aa80-439b-a203-22130cf2ec5d" width="300" alt="Description of Image 1">
-<img src="https://github.com/user-attachments/assets/62808b0b-8728-4f1b-b612-71bc350396e9" width="300" alt="Description of Image 2">
+<img src="https://github.com/user-attachments/assets/3f003245-aa80-439b-a203-22130cf2ec5d" width="300" height="200" alt="Description of Image 1">
+<img src="https://github.com/user-attachments/assets/62808b0b-8728-4f1b-b612-71bc350396e9" width="300" height="200" alt="Description of Image 2">
 
 
 
