@@ -37,16 +37,28 @@ As a result, users will have a more satisfying experience using Magneto's servic
 
 ### Glossary of Terms  
 
+Progressive Profiling: A technique that gradually collects user information over time, rather than all at once, to reduce friction and improve user experience. It ensures users are not overwhelmed and provides a more personalized interaction.
+
+Occupational Profile: A comprehensive description of the skills, knowledge, experience, and qualifications required for a specific job or profession. It outlines the key responsibilities, competencies, and attributes needed to perform effectively in a particular role.
+
+User Experience (UX): The overall experience a person has when interacting with a product, system, or service, taking into account aspects such as usability, accessibility, and efficiency. It focuses on designing solutions that meet user needs and provide meaningful and enjoyable interactions.
+
+Data Analysis: The process of systematically examining, transforming, and interpreting data to uncover patterns and trends. It involves using statistical and computational methods to make informed decisions or solve problems based on the information derived from the data.
+
+Algorithm: A set of steps, instructions or rules designed to solve a specific problem or perform a task. It processes input data, applies logical or mathematical operations, and produces an output, often used to automate decision-making or optimize processes.
 
 ---
 
 ## Section 2: Requirements & Research  
 
 ### Functional Requirements  
-
+[Requirements](https://github.com/users/mvasquezb99/projects/4)
 
 ### Exploration of Background  
  
+Now, let's look at some applications within our field of study that have used progressive profiling as a way to provide appropriate recommendations to their users:
+
+[LinkedIn](https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2F)
 
 ---
 
