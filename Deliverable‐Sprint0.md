@@ -60,31 +60,96 @@ Now, let's look at some applications within our field of study that have used pr
 
 [LinkedIn](https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2F)
 
+LinkedIn is an application that helps people find new opportunities and connect with professionals in the workforce. From the beginning, LinkedIn allows users to register simply by entering an email, a name, and a password. However, over time, users gradually add key aspects to their profile, such as work experience, skills, etc. These elements are essential since LinkedIn personalizes the user experience and displays job vacancies or people that best match their information.
+Although LinkedIn has not published specific details about the implementation of progressive profiling, the platform employs strategies aligned with this approach to enhance user experience and provide personalized recommendations.
+Our application aims not just for users to enter their information manually, but to narrow down the vast number of job profiles as much as possible. Instead of requiring users to fill out surveys or sections about their information, we replace this process with profile identification through interactions and brief questions.
+
+
+Some LinkedIn’s screens:
+![Image](https://github.com/user-attachments/assets/f340d84e-deda-44cd-af73-192e487f5f6a)
+![Image](https://github.com/user-attachments/assets/e84a8dfd-ddc1-4065-990f-06ebd2cc07dd)
+
+[Amazon](https://www.amazon.com/)
+
+Amazon implements the idea of progressive profiling by gradually gathering information on user's searches, previous purchases, ratings and reviews, wish lists, and other activities. Amazon can provide customers with a customized experience as a result.
+Our application's goal is to collect user interactions to allow our algorithm to customize users' profiles. We intend to employ Google Analytics technologies to monitor this activity to accomplish this.
+However, since our goal is to create an accurate profile with the fewest number of clicks, we do not concentrate on such a large procedure as Amazon. We anticipate that consumers will not spend a lot of time on the website perusing and completing questionnaires.
+
+Some Amazon’s screens:
+
+![Image](https://github.com/user-attachments/assets/3f003245-aa80-439b-a203-22130cf2ec5d)
+
+![Image](https://github.com/user-attachments/assets/62808b0b-8728-4f1b-b612-71bc350396e9)
+
+Algorithms:
+Content-based filtering is an algorithm used for making recommendations based on various methods, including item descriptions, tags, and other known data. It aims to identify user preferences using information that is not explicitly known. The algorithm analyzes personal user information based on interactions, likes, and dislikes related to different item features. The goal is to attribute key characteristics to the items displayed to the user, allowing the algorithm to align closely with the user's true profile and suggest the items they are likely to prefer most. This can be accomplished through learning techniques such as decision trees, cluster analysis, Bayesian classifiers, and more.
+
+Collaborative filtering is a recommendation method based on user interactions and behaviors. This method uses approaches such as the KNN-based collaborative filter applying the K-Nearest Neighbors algorithm to create recommendations. This collaborative filtering strategy is based on the notion that if two users have liked the same items in the past, they are likely to maintain similar preferences in the future.To determine the K nearest neighbors and offer suggestions based on their preferences, the K-Nearest Neighbors machine learning method measures the distance between users using several metrics, such as cosine similarity.
+
 ---
 
 ## Section 3: System & Planning  
 
 ### Story Mapping  
 
-### Backlog  
+![Image](https://github.com/user-attachments/assets/54cffbc8-7885-4f9d-832e-7f4c73b1e64d)
+
+### Backlog + Sprint Planning 
+
+The planning of Backlog and Sprint 1 was done based on the needs of the product to achieve an MVP and its difficulty. The following link shows the backlog where the requirements are already distributed by sprints.
+
 https://github.com/users/mvasquezb99/projects/4
-### Sprint 1 Planning  
- 
+
 
 ### Architecture Design  
  
 
 ### Scope  
   
+As mentioned earlier in this document, the primary goal of this project is to help new Magneto users feel comfortable by minimizing the number of questions they need to answer. This approach allows us to gather the necessary information to identify the best professional profile and occupation for them, even if they are unsure about which occupation they identify with.
+
+This application will enable users to access all of Magneto's available services, such as the job openings they provide, with minimal clicks. Additionally, it will help Magneto collect profile information more quickly and minimize the number of users who find the login process tedious.
+
+An additional solution that the project will offer is the capability for user profiles to develop based on their engagements with Magneto's services on their website, by implementing and setting up web analytics services.
+
 
 ### Dimension of the System and Non-Functional Requirements  
 
+- The system must make profile suggestions within 2 seconds
+- The interface must be intuitive for users.
+- The information entered by the user must be secure
+- All operating systems must support the system 
+- The system must have good maintainability
+- The system design must be modular to allow future enhancements.
+- Provide thorough documentation for both users and developers.
+- The system must provide meaningful error messages for error handling
+- The system error rate must be below 0.01% for all operations
+- The system must receive approval from the users to use their data.
+- The system shall continuously improve its profiling algorithm based on user interactions.
 
 ### Domain Model  
 
+The business domain of our project is professional profiling for job candidates in the Magneto platform. It focuses on collecting user responses through progressive profiling techniques, analyzing the data with algorithms, and suggesting the most suitable occupational profiles. The goal is to enhance user experience, reduce abandonment, and provide accurate career recommendations. This project has a lot of entities that represent the main domains of the product, those are: 
+
+The candidate, who is the user seeking job opportunities, would provide personal and professional information that will help to achieve the project objective.
+ 
+OccupationalProfile, this will be the different types of professional profiles we will have to classify the candidates, for this we will support in the Ocupacol 678 profiles.
+
+Answers, the candidates' responses to different interactions and questions, will help us to create a good algorithm that refines candidates' profiles.
+
+Questions, These will be part of the interaction with the user that will allow us to know them more.
+
+[Diagram](https://drive.google.com/file/d/1sVonCblqo1oEADhhbDjVWGyKoyXE3Fet/view?usp=sharing)
 
 ### Components Description  
- 
+
+User Interface: This component is responsible for the user's initial interaction. Through this interface, we collect the basic data needed to create a preliminary professional profile.
+Profiling Module: A core component of our solutions phase one, this module receives initial data from the user interface and generates a personalized profile using recommendation algorithms trained on a large dataset of other candidates registered in Magneto. Additionally, it is responsible for providing these generated profiles to the Magneto system, which will retrieve them for its use. 
+Updating Module: A core component of Phase Two of our solution, this module receives data from the Google Analytics API and captures various user interactions within Magneto's system. These interactions may include applied jobs, likes, dislikes, viewed jobs, and other metadata that will help the Updating Module modify a user's previous profile.
+Database: The primary data persistence component, responsible for storing and managing the profiles generated by the Profiling Module, ensuring efficient retrieval and availability for further processing.
+MAGNETO System: The primary consumer of the data generated by the Profiling Module, representing our client and utilizing the processed profiles for its operations. It should not be known by any other components, working as an isolated system from our solution.
+Google Analytics API: External component that is essential for tracking user interactions with Magneto's site. This component provides the AnalyticsData interface, which is required by the updating component to improve user profile personalization.
 
 ### Components System Diagram  
 
+[Diagram](https://drive.google.com/file/d/1iF8AukoBlKlNs-97ULTo-yyeBVamZBpD/view?usp=sharing)
