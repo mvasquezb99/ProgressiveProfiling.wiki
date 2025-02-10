@@ -33,6 +33,7 @@ As a result, users will have a more satisfying experience using Magneto's servic
 
 ### Description of the Process of the Iteration  
  
+[Diagram](https://eafit-my.sharepoint.com/:u:/g/personal/mvasquezb_eafit_edu_co/ERgq8XtKB71KqdCaBsuBGHgBDNp6fqC6-_fm6NFhey5OHg?e=V3dv4z&action=edit&or=PrevEdit)
 
 ### Glossary of Terms  
 
