@@ -28,6 +28,8 @@ The main goal of this project is to target an audience that uses Magneto but can
 
 As a result, users will have a more satisfying experience using Magneto's services, and their likelihood of finding suitable job opportunities will significantly increase.
 
+![Image](https://github.com/user-attachments/assets/12abb25d-101a-4542-8227-14701bd168db)
+
 
 ### Description of the Process of the Iteration  
  
