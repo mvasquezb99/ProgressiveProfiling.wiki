@@ -22,6 +22,12 @@ To achieve this, a software solution will be designed to begin profiling users f
 
 ### Target Audience and Context  
 
+There are many different job positions available, and often, several of them are very similar. Sometimes, the only difference is the title, making it difficult for users to know where they fit in. As a result, they struggle to provide a specific answer when it comes to identifying their profession.
+
+The main goal of this project is to target an audience that uses Magneto but cannot identify their profession. For some, the extensive list of possible job titles can be overwhelming. We aim to help users interact with our services in a more personalized manner, thereby increasing their chances of discovering job opportunities that align with their interests.
+
+As a result, users will have a more satisfying experience using Magneto's services, and their likelihood of finding suitable job opportunities will significantly increase.
+
 
 ### Description of the Process of the Iteration  
  
