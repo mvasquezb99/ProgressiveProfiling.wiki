@@ -172,6 +172,7 @@ Answers, the candidates' responses to different interactions and questions, will
 
 Questions, These will be part of the interaction with the user that will allow us to know them more.
 
+The diagram is in the following link:
 [Diagram](https://drive.google.com/file/d/1sVonCblqo1oEADhhbDjVWGyKoyXE3Fet/view?usp=sharing)
 
 ### Components Description  
@@ -190,4 +191,5 @@ Questions, These will be part of the interaction with the user that will allow u
 
 ### Components System Diagram  
 
+The diagram is in the following link:
 [Diagram](https://drive.google.com/file/d/1iF8AukoBlKlNs-97ULTo-yyeBVamZBpD/view?usp=sharing)
