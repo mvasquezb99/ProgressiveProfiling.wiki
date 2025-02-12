@@ -75,15 +75,11 @@ Algorithm: A set of steps, instructions or rules designed to solve a specific pr
 
 [Requirements](https://github.com/users/mvasquezb99/projects/4)
 
-<img src="https://github.com/user-attachments/assets/2a159d8e-d323-44c9-89df-e7cd751e5a2d" width="200">
-<img src="URL_IMAGEN_2" width="200">
-<img src="URL_IMAGEN_3" width="200">
+<img src="https://github.com/user-attachments/assets/2a159d8e-d323-44c9-89df-e7cd751e5a2d" width="300">
+<img src="https://github.com/user-attachments/assets/c3706b5c-cbe3-45b6-8c5d-ed25e27eb60a" width="300">
+<img src="https://github.com/user-attachments/assets/e025eab8-33b7-4c57-be74-26e145fd7b6e" width="300">
 
-![Image](https://github.com/user-attachments/assets/2a159d8e-d323-44c9-89df-e7cd751e5a2d)
 
-![Image](https://github.com/user-attachments/assets/c3706b5c-cbe3-45b6-8c5d-ed25e27eb60a)
-
-![Image](https://github.com/user-attachments/assets/e025eab8-33b7-4c57-be74-26e145fd7b6e)
   
 
 ### Exploration of Background  
