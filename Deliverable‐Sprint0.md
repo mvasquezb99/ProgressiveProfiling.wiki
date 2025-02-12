@@ -1,5 +1,3 @@
-# Sprint 0  
-
 ## Section 1: Introduction  
 
 ### Problem Description and Software Solution  
