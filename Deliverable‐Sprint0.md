@@ -72,6 +72,7 @@ Algorithm: A set of steps, instructions or rules designed to solve a specific pr
 * The system should notify the user that the profiling process has been successful before exiting the web.
 * The system shall notify users via email or push notifications when their profile has been refined.
 
+[Requirements](https://github.com/users/mvasquezb99/projects/4)
 
 ![Image](https://github.com/user-attachments/assets/2a159d8e-d323-44c9-89df-e7cd751e5a2d)
 
@@ -79,7 +80,6 @@ Algorithm: A set of steps, instructions or rules designed to solve a specific pr
 
 ![Image](https://github.com/user-attachments/assets/e025eab8-33b7-4c57-be74-26e145fd7b6e)
   
-[Requirements](https://github.com/users/mvasquezb99/projects/4)
 
 ### Exploration of Background  
  
