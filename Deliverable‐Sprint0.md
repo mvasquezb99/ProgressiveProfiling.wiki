@@ -51,7 +51,14 @@ Algorithm: A set of steps, instructions or rules designed to solve a specific pr
 
 ## Section 2: Requirements & Research  
 
-### Functional Requirements  
+### Functional Requirements (Brainstorm)
+
+![Image](https://github.com/user-attachments/assets/2a159d8e-d323-44c9-89df-e7cd751e5a2d)
+
+![Image](https://github.com/user-attachments/assets/c3706b5c-cbe3-45b6-8c5d-ed25e27eb60a)
+
+![Image](https://github.com/user-attachments/assets/e025eab8-33b7-4c57-be74-26e145fd7b6e)
+  
 [Requirements](https://github.com/users/mvasquezb99/projects/4)
 
 ### Exploration of Background  
