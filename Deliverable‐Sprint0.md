@@ -102,6 +102,7 @@ Collaborative filtering is a recommendation method based on user interactions an
 ### Story Mapping  
 
 ![Image](https://github.com/user-attachments/assets/54cffbc8-7885-4f9d-832e-7f4c73b1e64d)
+https://miro.com/app/board/uXjVLiUz8OU=/
 
 ### Backlog + Sprint Planning 
 
