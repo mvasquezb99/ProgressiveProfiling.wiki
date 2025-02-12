@@ -51,26 +51,26 @@ Algorithm: A set of steps, instructions or rules designed to solve a specific pr
 
 ### Functional Requirements (Brainstorm)
 
-* The user must be able to deny or accept an example profile. ```
-* The system must send the resulting profiles to Magneto. ```
-* The user must be able to enter their name, email address, and education through the user interface.```
-* The user must be able to select the professional occupations they identify with the most.```
-* The system must implement an algorithm to categorize users into different professional occupations.```
-* The system must display various professional occupations relevant to the user```
-* The system must display different candidate profiles to the user ```
-* The system should receive Google Analytics data from Magneto’s platform ```
-* The system should utilize Google Analytics data to update an existing profile ```
-* The system must create a profile for the users who use the app for the first time.```
-* The system must validate all user inputs (e.g., email, birthdate, etc.)```
-* The system should periodically send questions to the user, allowing for profile updates with non-deductible information.```
-* The system must save the user-generated profile on the database. ```
-* The system shall track and store the user's selections (accepted and denied profiles) in the database.```
-* The system shall dynamically adjust the suggested profiles based on previous user selections.```
-* The system shall implement a progress indicator to inform users how far they are in the profiling process.```
-* The system shall redirect users to the main page after their profile is generated.```
-* The system shall allow users to retake the profile selection process if they believe the generated profile is inaccurate.```
-* The system should notify the user that the profiling process has been successful before exiting the web.```
-* The system shall notify users via email or push notifications when their profile has been refined.```
+* The user must be able to deny or accept an example profile. 
+* The system must send the resulting profiles to Magneto. 
+* The user must be able to enter their name, email address, and education through the user interface.
+* The user must be able to select the professional occupations they identify with the most.
+* The system must implement an algorithm to categorize users into different professional occupations.
+* The system must display various professional occupations relevant to the user
+* The system must display different candidate profiles to the user 
+* The system should receive Google Analytics data from Magneto’s platform 
+* The system should utilize Google Analytics data to update an existing profile 
+* The system must create a profile for the users who use the app for the first time.
+* The system must validate all user inputs (e.g., email, birthdate, etc.)
+* The system should periodically send questions to the user, allowing for profile updates with non-deductible information.
+* The system must save the user-generated profile on the database. 
+* The system shall track and store the user's selections (accepted and denied profiles) in the database.
+* The system shall dynamically adjust the suggested profiles based on previous user selections.
+* The system shall implement a progress indicator to inform users how far they are in the profiling process.
+* The system shall redirect users to the main page after their profile is generated.
+* The system shall allow users to retake the profile selection process if they believe the generated profile is inaccurate.
+* The system should notify the user that the profiling process has been successful before exiting the web.
+* The system shall notify users via email or push notifications when their profile has been refined.
 
 
 ![Image](https://github.com/user-attachments/assets/2a159d8e-d323-44c9-89df-e7cd751e5a2d)
