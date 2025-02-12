@@ -75,6 +75,10 @@ Algorithm: A set of steps, instructions or rules designed to solve a specific pr
 
 [Requirements](https://github.com/users/mvasquezb99/projects/4)
 
+<img src="https://github.com/user-attachments/assets/2a159d8e-d323-44c9-89df-e7cd751e5a2d" width="200">
+<img src="URL_IMAGEN_2" width="200">
+<img src="URL_IMAGEN_3" width="200">
+
 ![Image](https://github.com/user-attachments/assets/2a159d8e-d323-44c9-89df-e7cd751e5a2d)
 
 ![Image](https://github.com/user-attachments/assets/c3706b5c-cbe3-45b6-8c5d-ed25e27eb60a)
@@ -191,5 +195,6 @@ The diagram is in the following link:
 
 ### Components System Diagram  
 
+![Image](https://github.com/user-attachments/assets/49688faa-1ac5-4a34-9dd8-a34764edbb1d)
 The diagram is in the following link:
 [Diagram](https://drive.google.com/file/d/1iF8AukoBlKlNs-97ULTo-yyeBVamZBpD/view?usp=sharing)
