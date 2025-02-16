@@ -35,4 +35,16 @@ Sprint 0 is due next week, so we plan to meet with our Product Owner again on Mo
 
 After that, once we’ve applied all the corrections from the previous sprint, we will focus on addressing any mistakes we may have made and dedicate more effort to beginning the development of the various functional requirements outlined in the project’s backlog.
 
+# Weekly 2
+> 10/02/25 - 16/02/25
+## What did we do last week?
+Last week, we met with our Product Owner to present the design, ideas, and planning we had completed for this sprint, as well as to share what we had prepared for the next sprint. Our main focus was on ensuring that the Sprint 0 requirements were as clear and well-defined as possible. 
+
+## What did we do this week?
+This week, we had the Sprint 0 presentation for the Product Owner, where we explained the identified problem and how we are going to approach it. During the presentation, various questions were raised by Magneto and the teacher. Taking these questions into account, the team met and applied general corrections based on their feedback, making the Sprint 0 design phase more complete and giving us a clearer approach for the recently started Sprint 1. 
+      
+## What are we going to do next week?
+
+We have started working on Sprint 1 user stories that each of us was assigned, focusing on the more UI-oriented user stories first in order to dedicate most of the time during Sprint 1 to the design and implement the core of our solution, the algorithm.
+
 <br>
