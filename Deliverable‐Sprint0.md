@@ -190,7 +190,4 @@ The diagram is in the following link:
 **Google Analytics API**: External component that is essential for tracking user interactions with Magneto's site. This component provides the AnalyticsData interface, which is required by the updating component to improve user profile personalization.
 
 ### Components System Diagram  
-
-![Image](https://github.com/user-attachments/assets/49688faa-1ac5-4a34-9dd8-a34764edbb1d)
-The diagram is in the following link:
 [Diagram](https://drive.google.com/file/d/1iF8AukoBlKlNs-97ULTo-yyeBVamZBpD/view?usp=sharing)
