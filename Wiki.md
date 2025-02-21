@@ -47,4 +47,16 @@ This week, we had the Sprint 0 presentation for the Product Owner, where we expl
 
 We have started working on Sprint 1 user stories that each of us was assigned, focusing on the more UI-oriented user stories first in order to dedicate most of the time during Sprint 1 to the design and implement the core of our solution, the algorithm.
 
+# Weekly 3
+> 17/02/25 - 23/02/25
+
+## What did we do last week?
+We had the Sprint 0 presentation for the Product Owner, where we explained the identified problem and how we are going to approach it. During the presentation, various questions were raised by Magneto and the teacher. Taking these questions into account, the team met and applied general corrections based on their feedback.
+
+## What did we do this week?
+This week, the team decided to put effort at the beginning of the sprint into getting the more UI-oriented user stories out of the way, so we could dedicate the remaining time of Sprint 1 fully to the algorithm. The objective was completed: we had a functional front-end by midweek and a full database connection by the end, setting up the tools for us to start building the algorithm
+      
+## What are we going to do next week?
+We have already started designing the algorithm, but the objective is to have a basic and functional approach to it by next week.
+
 <br>
