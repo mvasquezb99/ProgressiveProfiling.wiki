@@ -192,7 +192,7 @@ With these strategies, we ensure that the Progressive Profiling service works ef
 
 ## Software Quality Check
 
-###Static Code Analysis
+### Static Code Analysis
 
 ![Screenshot 2025-03-07 at 2 43 56 PM](https://github.com/user-attachments/assets/b5354c7d-78bc-402d-93a1-69c448ef8837)
 
@@ -231,7 +231,7 @@ Importantly, Prettier is designed to complement ESLint rather than replace it. D
 
 You can learn more here: https://prettier.io/docs/comparison
 
-###Naming Standards (--------------------FALTA PONERLO------------------)
+### Naming Standards (--------------------FALTA PONERLO------------------)
 
 ## Extras
 ### Branching Strategy
