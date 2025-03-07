@@ -192,6 +192,47 @@ With these strategies, we ensure that the Progressive Profiling service works ef
 
 ## Software Quality Check
 
+###Static Code Analysis
+
+![Screenshot 2025-03-07 at 2 43 56 PM](https://github.com/user-attachments/assets/b5354c7d-78bc-402d-93a1-69c448ef8837)
+
+For both our frontend and backend applications, we use [ESLint](https://eslint.org/), a powerful static code analysis tool specifically designed for JavaScript and TypeScript. This linter plays a crucial role in maintaining high-quality code by helping us adhere to established best programming practices throughout the development process.
+
+ESLint offers a comprehensive set of configurable rules that address various coding standards and styles. These rules cover multiple aspects, including consistency in code formatting, management of undefined variables, and identification of unused variables, along with other potential issues that could lead to bugs or decreased readability.
+
+To customize our linting process to suit our unique coding style and project requirements, we have defined all our ESLint rules in the ‘eslint.config.mjs’ file. This configuration file enables us to activate or deactivate specific rules, set their severity levels, and adjust the linter's behavior to align with our development team's standards, ensuring a unified coding approach across our project. By integrating ESLint into our workflow, we can significantly enhance code quality, maintainability, and collaboration among team members.
+
+The most important rules for the frontend include:
+
+* no-unused-vars
+* no-undef
+* react/prop-types
+* react/jsx-uses-react
+* react-hooks/rules-of-hooks
+* react-hooks/exhaustive-deps
+
+For the backend, the following rules are fundamental:
+
+* no-empty-functions
+* no-empty-interface
+* no-explicit-any
+* no-misused-promises
+* no-unsafe-call
+* no-unsafe-member-access
+* no-unused-vars
+
+For more backend rules, please refer to: https://typescript-eslint.io/rules/no-unused-vars
+
+The team utilizes [Prettier](https://prettier.io/) as the primary code formatter for a variety of programming languages, including JavaScript, TypeScript, JSX, JSON, HTML, and more. This tool plays a crucial role in ensuring that the code adheres to a consistent style across the entire project. By parsing and re-printing the entire codebase, Prettier helps achieve predefined formatting standards, which enhances overall code readability and maintainability. It automatically formats the code according to established conventions, effectively establishing a set of ground rules for writing code within the project.
+
+One of the key advantages of using Prettier is its ability to alleviate the pressure on newcomers to JavaScript, allowing them to focus on writing high-quality code without becoming overwhelmed by concerns related to formatting and readability. This feature makes it an invaluable tool not only for beginners but also for experienced developers who appreciate the efficiency and uniformity that Prettier brings to their coding practices.
+
+Importantly, Prettier is designed to complement ESLint rather than replace it. Developers are encouraged to use both tools in tandem, with Prettier handling the formatting aspects and ESLint focusing on identifying and rectifying bugs. This collaborative approach allows teams to maintain clean, readable code while also ensuring adherence to best practices and preventing the introduction of errors.
+
+You can learn more here: https://prettier.io/docs/comparison
+
+###Naming Standards (--------------------FALTA PONERLO------------------)
+
 ## Extras
 ### Branching Strategy
 We are using GitHub Flow as our branching strategy. This approach is effective for small teams like ours, as it enhances modularity in development and reduces merge conflicts. The primary concept is to create a new branch for each feature, bug fix, or refactor. Once a branch is merged, it is closed.
