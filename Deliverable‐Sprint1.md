@@ -231,7 +231,7 @@ Importantly, Prettier is designed to complement ESLint rather than replace it. D
 
 You can learn more here: https://prettier.io/docs/comparison
 
-### Naming Standards (--------------------FALTA PONERLO------------------)
+### Naming Standards
 
 We follow the naming standards commonly used in the main frameworks: React with Vite for the frontend and NestJS for the backend. Below, you will find the naming conventions we have adopted to enhance readability and maintain code consistency, ensuring that any developer can contribute to the project at any time.
 
