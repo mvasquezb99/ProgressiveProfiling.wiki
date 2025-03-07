@@ -184,6 +184,8 @@ With these strategies, we ensure that the Progressive Profiling service works ef
 
 ## Usability Tests
 
+[Usabilty Tests](https://github.com/users/mvasquezb99/projects/5)
+
 ## Functional Test Cases
 
 ## Prototype
