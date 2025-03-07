@@ -233,6 +233,96 @@ You can learn more here: https://prettier.io/docs/comparison
 
 ### Naming Standards (--------------------FALTA PONERLO------------------)
 
+We follow the naming standards commonly used in the main frameworks: React with Vite for the frontend and NestJS for the backend. Below, you will find the naming conventions we have adopted to enhance readability and maintain code consistency, ensuring that any developer can contribute to the project at any time.
+
+**Frontend (React + Vite):**
+
+_General:_
+
+* Work only with React functional Components.
+* Export default all Components.
+* Component names in PascalCase.
+* Constants in UPPER_SNAKE_CASE.
+* Structure folders in camelCase.
+* Main controllers folders in PascalCase.
+* Inside each Components folder a Stories folder containing the stories files for each of the folder components.
+
+_File naming conventions:_
+
+* Filename (Component): <Component>.jsx
+* * Example: PofileForm.jsx
+* Filename (Stories): <Component>.stories.jsx
+* * Example: ProfileForm.stories.jsx
+
+_HTML Semantics standards:_
+* * ----------------------------- FALTA PONER -----------------------------------
+
+### Backend (NestJS): 
+
+_General:_
+
+* Define all function's visibility
+* Enums in PascalCase and properties in uppercase
+* Environment variables in UPPER_SNAKE_CASE
+* Constants in UPPER_SNAKE_CASE
+* Main routes in plural
+* Folders in camelCase
+* Types PascalCase for name and camelCase for members
+* Use ';' at the end of each line
+
+_File naming conventions (single entity):_
+
+* Filename (controller): <entity>.controller.ts
+* * Example: user.controller.ts
+* Filename (service): <entity>.service.ts
+* * Example: user.service.ts
+* Filename (interface): <entity>.interface.ts
+* * Example: user.interface.ts
+* Filename (dto): <request | response>-<entity>.dto.ts
+* * Example: response-user.dto.ts
+* Filename (mapper): <entity>.mapper.ts
+* * Example: user.mapper.ts
+* Filename (model): <entity>.model.ts
+* * Example: user.model.ts
+
+_File naming conventions (multiple entities):_
+
+* Filename: <entity>-<entity>.<type>.ts
+* * Example: user-location.<type>.ts
+
+_Functions:_
+
+* Function Name: findAll
+* * Description: Find all entities
+* Function Name: findOne
+* * Description: Find a single entity
+* Function Name: findBy<filter>
+* * Description: Find all entities by a given filter
+* Function Name: findOneBy<filter>
+* * Description: Find one entity by a given filter
+* Function Name: updateAll
+* * Description: Update all entities
+* Function Name: updateOne
+* * Description: Update a single entity
+* Function Name: deleteAll
+* * Description: Delete all entities
+* Function Name: deleteOne
+* * Description: Delete one entity
+
+_Classes:_
+
+* ClassName (PascalCase): <Entity>Class
+* * Example: UserClass
+* Properties (camelCase): <property>
+* * Example: firstName
+
+Links:
+
+* https://github.com/stephenhenckaerts/appwise-nestjs-naming-conventions/blob/main/naming-conventions.md
+* https://basarat.gitbook.io/typescript/styleguide#type-vs.-interface
+* https://docs.nestjs.com/
+
+
 ## Extras
 ### Branching Strategy
 We are using GitHub Flow as our branching strategy. This approach is effective for small teams like ours, as it enhances modularity in development and reduces merge conflicts. The primary concept is to create a new branch for each feature, bug fix, or refactor. Once a branch is merged, it is closed.
