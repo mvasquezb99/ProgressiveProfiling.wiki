@@ -99,7 +99,7 @@ Our competition is made up of companies specialized in software development and 
 
 Our competitive advantage is that we specialize in approaching Progressive Profiling to optimize user retention. We have adaptive and scalable solutions that can be easily integrated into various industries. Finally, our product is made agile with affordable costs compared to international platforms. So our challenge is to differentiate ourselves through our capacity for customization and flexibility, enabling companies like Magneto Empleos to reduce friction in the user experience and improve conversion on their platforms.
 
-### Product or Service 
+**Product or Service**
 
 **Description:**
 Our Progressive Profiling service is designed to optimize the user experience on employment platforms like Magento Empleos, reducing friction in the job search process and improving the accuracy of job recommendations. The process is divided into several key stages:
