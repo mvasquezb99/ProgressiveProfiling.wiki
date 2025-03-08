@@ -60,3 +60,31 @@ This week, the team decided to put effort at the beginning of the sprint into ge
 We have already started designing the algorithm, but the objective is to have a basic and functional approach to it by next week.
 
 <br>
+
+# Weekly 4
+> 24/02/25 - 02/03/25
+
+## What did we do last week?
+Last week, the team worked on user experience. During the previous week, we worked on choosing the most attractive example profiles for the user, as well as implementing our classes and seeding the database with some fake information. We also made the connection of our database.
+
+## What did we do this week?
+This week, after our meeting, we decided to start developing our algorithm by analyzing various approaches. First, we chose to focus on categorizing the user through profile selection via swiping. To achieve this, we added a new "super like" button that allows the user to indicate if a showed profile is highly compatible with him. Additionally, during this week, we continued improving our database and added new relationships between different categories with weights depending on their level of similarity. This will enable us to provide better recommendations to the user. We also implemented the preference weighting algorithm based on the "likes" received from the user.
+      
+## What are we going to do next week?
+Next week, we plan to continue refining this preference weighting and start structuring the JSON with the initial data we are gathering from this first approach.
+
+<br>
+
+# Weekly 4
+> 03/03/25 - 09/03/25
+
+## What did we do last week?
+The previous week, we started with the implementation of our algorithm with a first part dedicated to the weighting of different categories based on the likes received by the user. In addition, we define relationships between associated categories by means of a weight that represents the level of similarity between them.
+
+## What did we do this week?
+This week, we decided to spend more time on the algorithm and fix some aspects that were failing within the database, we implemented two-way relationships and improved the database seed by adding relationships between users and occupations. In addition, we continue to work on the initial weighting algorithm and define some aspects of the JSON structure.
+      
+## What are we going to do next week?
+Next week, we will have our second presentation with the product owner. Based on their feedback, we plan to make the necessary adjustments and dedicate the rest of the week to continuing with the second phase of the algorithm implementation.
+
+<br>
