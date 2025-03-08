@@ -351,6 +351,7 @@ In the backend, we are utilizing several packages to enhance security and protec
 
 ![Screenshot 2025-03-07 at 2 00 33 PM](https://github.com/user-attachments/assets/779ab1c4-d465-4498-9d25-52f4e85c7220)
 
+[Swagger](https://swagger.io/docs/): For the back-end, we are using Swagger to automatically create all the API documentation, from endpoints to DTOs, all with examples and testing
 
 
 
