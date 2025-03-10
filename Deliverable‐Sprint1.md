@@ -181,14 +181,13 @@ Correction of biases in the Algorithm: The generated recommendations are monitor
 	
 With these strategies, we ensure that the Progressive Profiling service works efficiently, safely, and optimally, maximizing its positive impact on the companies that implement it.
 
-
-## Usability Tests
-
-[Usabilty Tests](https://github.com/users/mvasquezb99/projects/5)
-
 ## Functional Test Cases
-
+[Test cases](https://github.com/users/mvasquezb99/projects/5)
 ## Prototype
+To try the Prototype we have for this sprint, follow this steps:
+1. ... 
+2. ...
+3. ...
 
 ## Software Quality Check
 
