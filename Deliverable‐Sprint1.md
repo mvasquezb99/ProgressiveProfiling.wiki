@@ -239,13 +239,17 @@ We follow the naming standards commonly used in the main frameworks: React with 
 
 _General:_
 
-* Work only with React functional Components.
-* Export default all Components.
-* Component names in PascalCase.
-* Constants in UPPER_SNAKE_CASE.
-* Structure folders in camelCase.
-* Main controllers folders in PascalCase.
-* Inside each Components folder a Stories folder containing the stories files for each of the folder components.
+- Work only with **React functional components**.  
+- **Export default** for all components.  
+- Use **PascalCase** for component names.  
+- Use **UPPER_SNAKE_CASE** for constants.  
+- Structure folders using **camelCase**.  
+- Name main component folders using **PascalCase**.  
+- Inside each component's folder, include a `Stories` folder containing the story files for each component in that folder.  
+- Use only **English** for variable and function declarations.  
+- Do not use **acronyms** or **non-English words** when declaring variables or functions.  
+- Always use `;` at the end of each line.  
+
 
 _File naming conventions:_
 
@@ -253,6 +257,7 @@ _File naming conventions:_
 * * Example: PofileForm.jsx
 * Filename (Stories): <Component>.stories.jsx
 * * Example: ProfileForm.stories.jsx
+
 
 _HTML Semantics standards:_
 
