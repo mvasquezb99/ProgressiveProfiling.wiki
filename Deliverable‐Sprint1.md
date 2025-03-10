@@ -255,7 +255,8 @@ _File naming conventions:_
 * * Example: ProfileForm.stories.jsx
 
 _HTML Semantics standards:_
-* * ----------------------------- FALTA PONER -----------------------------------
+
+* Use the sematics HTML elements to describe the elements to both the browser and other developers.
 
 ### Backend (NestJS): 
 
