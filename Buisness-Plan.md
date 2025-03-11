@@ -4,7 +4,8 @@
 
 **Description:**
 
-We are a company specializing in providing Progressive Profiling services, focused on the development of software that optimizes user interaction on digital platforms through intelligent data collection and the application of advanced algorithms. Our software personalizes the user experience, offering precise recommendations and obtaining key information to improve the operations of each company. Our service helps improve the lack of personalization on digital platforms, something that reduces the user experience. With our solution, we help companies offer more relevant and efficient experiences, increasing the loyalty and engagement of their customers.
+We are a company specializing in providing Progressive Profiling services, focused on the development of software that optimizes user interaction on digital platforms through intelligent data collection and the application of advanced algorithms. Our software personalizes the user experience, offering precise recommendations and obtaining key information to improve the operations of each company. Our service helps improve the lack of personalization on digital platforms, something that reduces the user experience. With our solution, we help companies offer more relevant and efficient experiences, increasing the loyalty and engagement of their customers. For our business we offer different types of subscriptions that depending on the complexity of the personalized solution it has a specific price.
+
 
 **Founders and Management Team:**
 
@@ -48,7 +49,7 @@ According to Forbes and Statista, the demand for technologies that optimize the 
 **Market Segmentation:**
 Given the transversal impact of Progressive Profiling, the market is broad and highly competitive. However, we can segment it into three broad categories:
 
-**E-commerce Companies:** They need to improve personalization to increase conversions and customer loyalty.
+E-commerce Companies: They need to improve personalization to increase conversions and customer loyalty.
 Social Networks and Content Platforms: They seek to optimize the interaction between users and engagement with their services.
 Employment and Human Resources Platforms: They require improving the match between job offers and candidates, reducing friction in the application process.
 
