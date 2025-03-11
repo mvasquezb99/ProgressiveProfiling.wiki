@@ -36,6 +36,11 @@ In this meeting, the team focused on outlining every aspect of the initial appro
 
 After that, we established tasks for each team member to work towards achieving the Sprint 1 delivery.
 
+### Meeting Summaty - 03/10/2025
+![Screenshot 2025-03-10 at 5 26 42 PM](https://github.com/user-attachments/assets/ccd8c1c8-eaab-4e51-b6cf-84032d57aada)
+
+In this meeting, we showed the product owner some features that had been added in recent weeks, in addition to answering certain doubts we had regarding the project.
+
 ## Business Plans
 
 ### 1. Executive Summary 
