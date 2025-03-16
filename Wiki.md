@@ -88,3 +88,17 @@ This week, we decided to spend more time on the algorithm and fix some aspects t
 Next week, we will have our second presentation with the product owner. Based on their feedback, we plan to make the necessary adjustments and dedicate the rest of the week to continuing with the second phase of the algorithm implementation.
 
 <br>
+
+# Weekly 6
+> 10/03/25 - 16/03/25
+
+## What did we do last week?
+Last week, we refined the first part of the algorithm and foxed some bugs that we were having with the database and de user interface. We also implemeted new two-way relationships and the weight attribute to relate categories.
+
+## What did we do this week?
+This week, we did the sprint 1 presentation to the product owner and we got feedback of our project. 
+      
+## What are we going to do next week?
+Next week, we plan to continue working on the algorithm improving the first approach and refine the database seeding.
+
+<br>
