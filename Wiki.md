@@ -93,7 +93,7 @@ Next week, we will have our second presentation with the product owner. Based on
 > 10/03/25 - 16/03/25
 
 ## What did we do last week?
-Last week, we refined the first part of the algorithm and foxed some bugs that we were having with the database and de user interface. We also implemeted new two-way relationships and the weight attribute to relate categories.
+Last week, we refined the first part of the algorithm and fixed some bugs that we were having with the database and the user interface. We also implemented new two-way relationships and the weight attribute to relate categories.
 
 ## What did we do this week?
 This week, we did the sprint 1 presentation to the product owner and we got feedback of our project. 
