@@ -1,6 +1,6 @@
 ## Architecture Update
 
-[Clases diagram updated](https://drive.google.com/file/d/1v2wYxdVKFH8XOcPF-8u6GFzBluOH4ydp/view?usp=sharing)
+[Clases diagram updated](https://drive.google.com/file/d/1sVonCblqo1oEADhhbDjVWGyKoyXE3Fet/view?usp=sharing)
 
 [Components diagram updated](https://drive.google.com/file/d/1iF8AukoBlKlNs-97ULTo-yyeBVamZBpD/view?usp=sharing)
 
