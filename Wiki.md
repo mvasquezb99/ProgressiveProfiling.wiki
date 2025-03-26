@@ -102,3 +102,15 @@ This week, we did the sprint 1 presentation to the product owner and we got feed
 Next week, we plan to continue working on the algorithm improving the first approach and refine the database seeding.
 
 <br>
+
+# Weekly 7
+> 17/03/25 - 23/03/25
+
+## What did we do last week?
+Last week we present the MVP for sprint 1 with the product owner and teacher, we got feedback of the product.
+
+## What did we do this week?
+This week we create the plan for the development of the sprint 2, assigned tasks for each team member, also we started developing some automatic tests
+      
+## What are we going to do next week?
+Nest week we plan on developing more tests and start redefining functionalities based on the feedback and the product owner's view
