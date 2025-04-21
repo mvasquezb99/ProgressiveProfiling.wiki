@@ -176,3 +176,70 @@ We can offer discounts to our clients to refer our product, this will bring us n
 | TRAVEL | - | - | - |
 | **TOTAL** | **$29,000,000** | **$15,000,000** | **$44,000,000** |
 
+Operational Budget
+
+| Category              | Monthly Value (COP) | Description |
+|-----------------------|---------------------|-------------|
+| Salaries (Core Team)  | $12,000,000         | 5 minimum salaries |
+| Cloud Hosting (AWS)   | $2,000,000          | Traffic between 5,000 to 10,000 users |
+| Office Rent/Co-Working| $0                  | We use EAFIT coworking space |
+| Software Licenses     | $3,000,000          | API, AWS, Copyright registration |
+| Marketing (SEO/Ads)   | $1,500,000          | To have new clients, pay for advertising on different social networks |
+| Legal & Accounting    | $2,500,000          | Commercial license and taxes |
+| Utilities (Internet, Power) | $500,000     |  |
+| **Total Fixed Costs** | **$21,500,000**     |  |
+
+Variable Costs (Per Unit/Client)
+These costs are mainly for new clients.
+
+
+| Category                        | Cost per Unit/Client (COP) |
+|--------------------------------|-----------------------------|
+| Server Costs (Per Client)      | $30,000                     |
+| Customer Support (Per User)    | $20,000                     |
+| Third-Party API Calls          | $10,000                     |
+| Transaction Fees (Payment Gateway) | $15,000                |
+| Onboarding/Training (Per Client)   | $100,000               |
+| **Total**                      | **$175,000**                |
+
+First-Year Operational Projection
+
+Service Type:
+
+Progressive Profiling SaaS Platform
+
+Subscription Plans:
+
+| Plan  | Price per Client/Month (COP) | Target Audience              |
+|-------|-------------------------------|-------------------------------|
+| Basic | $800,000                      | Small businesses, startups    |
+| Pro   | $1,200,000                    | Medium-sized companies        |
+
+First-Year Operational Projection
+For this projection we stipulate that half of the clients use Basic subscription and the other half use Pro subscription .
+
+## Monthly Financial Projection
+
+| Month | Clients (Cumulative) | Income (Revenue)   | Expenses                         | Profit (Income - Expenses) |
+|-------|-----------------------|---------------------|----------------------------------|-----------------------------|
+| 1     | 1                     | $1,200,000          | $21,500,000 + $175,000           | -$20,475,000                |
+| 2     | 2                     | $2,000,000          | $21,500,000 + $175,000           | -$19,675,000                |
+| 3     | 4                     | $4,000,000          | $21,500,000 + $175,000 × 2       | -$17,850,000                |
+| 4     | 5                     | $4,800,000          | $21,500,000 + $175,000           | -$16,875,000                |
+| 5     | 7                     | $6,800,000          | $21,500,000 + $175,000 × 2       | -$15,050,000                |
+| 6     | 10                    | $10,000,000         | $21,500,000 + $175,000 × 3       | -$12,025,000                |
+| 7     | 13                    | $12,800,000         | $21,500,000 + $175,000 × 3       | -$9,225,000                 |
+| 8     | 16                    | $16,000,000         | $21,500,000 + $175,000 × 3       | -$6,025,000                 |
+| 9     | 20                    | $20,000,000         | $21,500,000 + $175,000 × 4       | -$2,200,000                 |
+| 10    | 25                    | $25,200,000         | $21,500,000 + $175,000 × 5       | $2,825,000                  |
+| 11    | 30                    | $30,000,000         | $21,500,000 + $175,000 × 5       | $7,625,000                  |
+| 12    | 35                    | $34,800,000         | $21,500,000 + $175,000 × 5       | $12,425,000                 |
+
+
+### 9. Balance
+
+Balance
+
+Our company has projected steady growth over the course of a year. According to the annual projection, we will start with an initial revenue of $1,200,000 and expenses of $21,675,000, which will generate significant initial losses. However, as we increased the number of customers and subscriptions to our services, the gap between revenue and expenses progressively narrowed. In the ninth month, with 20 accumulated customers that we project, we managed to approach the break-even point with a minimal loss of $2,200,000. Finally, in the tenth month, after reaching 25 possible customers, we will generate $25,200,000 in revenue, we surpassed the break-even threshold, earning a profit of $2,825,000. From this point on, profits grew steadily, reaching $12,425,000 at the end of the year with 35 clients. This analysis shows that, with the expansion of our subscriber base, our business model became profitable after the tenth month.
+
+
