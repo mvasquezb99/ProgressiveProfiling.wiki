@@ -160,23 +160,19 @@ We can offer discounts to our clients to refer our product, this will bring us n
 
 ### 8. Finances
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-e6949856-7fff-0a6b-b6d0-f1a545e65f59"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Pre-Operation Budget</span></p><br /><br /><div dir="ltr" style="margin-left:0pt;" align="left">
-CATEGORY | FUNDING SOURCES | FUNDING SOURCES | TOTAL
--- | -- | -- | --
-  | Own (Entrepreneur Team) | Other Sources (Specify) |  
-EMPLOYEES5 minimum salaries  for two months | $15,000,000 | $10,000 (Angel Investor) | $25,000,000
-EQUIPMENTWe are giving 2 computers to the teammates that need it. | $2,000,000 | $4,000,000 (Bank Loan) | $6,000,000
-SOFTWARECloud hosting AWS, APIs | $8,000,000 | - | $8,000,000
-MATERIALS | - | - | -
-FIELD WORK | - | - | -
-BIBLIOGRAPHIC MATERIALSupport the development of the project with books or online courses | $2,000,000 | - | $2,000,000
-PUBLICATIONS, PATENTS, OR SOFTWARE REGISTRATIONSince our magneto client is interested in creating a paper, we can create it and if we need any extras to help us with the development, magneto can help us. | - | $1,000,000 (Magneto) | $1,000,000
-TECHNICAL SERVICESOutsourced cybersecurity or legal support. | $2,000,000 | - | $2,000,000
-TRAVEL | - | - | -
-TOTAL | $29,000,000 | $15,000,000 | $44,000,000
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+## Pre-Operation Budget
+
+| CATEGORY | FUNDING SOURCES (Own - Entrepreneur Team) | FUNDING SOURCES (Other Sources - Specify) | TOTAL |
+|----------|--------------------------------------------|-------------------------------------------|--------|
+| EMPLOYEES | 5 minimum salaries for two months<br>$15,000,000 | $10,000 (Angel Investor) | $25,000,000 |
+| EQUIPMENT | We are giving 2 computers to the teammates that need it.<br>$2,000,000 | $4,000,000 (Bank Loan) | $6,000,000 |
+| SOFTWARE | Cloud hosting AWS, APIs<br>$8,000,000 | - | $8,000,000 |
+| MATERIALS | - | - | - |
+| FIELD WORK | - | - | - |
+| BIBLIOGRAPHIC MATERIAL | Support the development of the project with books or online courses<br>$2,000,000 | - | $2,000,000 |
+| PUBLICATIONS, PATENTS, OR SOFTWARE REGISTRATION | Since our magneto client is interested in creating a paper, we can create it and if we need any extras to help us with the development, magneto can help us.<br>- | $1,000,000 (Magneto) | $1,000,000 |
+| TECHNICAL SERVICES | Outsourced cybersecurity or legal support.<br>$2,000,000 | - | $2,000,000 |
+| TRAVEL | - | - | - |
+| **TOTAL** | **$29,000,000** | **$15,000,000** | **$44,000,000** |
+
