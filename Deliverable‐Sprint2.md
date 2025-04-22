@@ -1,7 +1,10 @@
 # Sprint 2
 
 ## Team meetings
-For pictures of the team meetings, see ...
+![Reunion 1](https://github.com/user-attachments/assets/4ec00e12-4b51-4851-9457-fbfd55456f1c)
+![Reunion 2](https://github.com/user-attachments/assets/9b261ab0-d5c9-481b-a754-0f546dfde241)
+![Reunion 3](https://github.com/user-attachments/assets/ef2c05af-696e-4e4b-ada5-13d2e9438bf2)
+![Reunion 5](https://github.com/user-attachments/assets/73112afe-18d3-4e36-a466-c2b2eebdbbf7)
 
 ## Second Version of the Business Plan
 
@@ -97,7 +100,7 @@ Assumption: 50 % of clients choose **Basic**, 50 % choose **Pro**.
 
 Our company has projected steady growth over the course of a year. According to the annual projection, we will start with an initial revenue of $1,200,000 and expenses of $21,675,000, which will generate significant initial losses. However, as we increased the number of customers and subscriptions to our services, the gap between revenue and expenses progressively narrowed. In the ninth month, with 20 accumulated customers that we project, we managed to approach the break-even point with a minimal loss of $2,200,000. Finally, in the tenth month, after reaching 25 possible customers, we will generate $25,200,000 in revenue, we surpassed the break-even threshold, earning a profit of $2,825,000. From this point on, profits grew steadily, reaching $12,425,000 at the end of the year with 35 clients. This analysis shows that, with the expansion of our subscriber base, our business model became profitable after the tenth month.
 
-Balance image...
+![Screenshot 2025-04-21 203858](https://github.com/user-attachments/assets/bcf7ec63-bdac-4d01-b678-6a344833ee75)
 
 
 ---
@@ -265,8 +268,9 @@ The unitary tests for the frontend are going to be separated by React Component 
 | Allow advance when at least one profession selected      | Unit | Ensures that when the requirement of at least one profession selected is met, the user can continue the process. |
 
 #### E2E Tests (Cypress)
+![Screenshot 2025-04-21 204000](https://github.com/user-attachments/assets/eefbd8ef-d56a-41c4-9d5a-b7deeeb3e36f)
 
-E2E Image
+
 
 Ensures that all interactions between the user and the application function correctly and as expected, from the initial form to the profile submission. It progressively checks the functionality of each form and finally runs all the application’s functionalities, verifying that they work harmoniously as intended.
 
