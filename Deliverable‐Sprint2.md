@@ -298,7 +298,7 @@ We designed the test for the most main logic of the application, the most import
 | Functionality / Endpoint                               | Test Type   | Justification |
 |--------------------------------------------------------|-------------|---------------|
 | `findAll` returns array of `ResponseUserDto`           | Unit        | Ensures that the findAll method returns the correct information when used. |
-| `findByCategory` returns users matching category       | Unit        | Ensures that the findAll method returns the correct information when used. |
+| `findByCategory` returns users matching category       | Unit        | Ensures that the findByCategory method returns the correct information when used. |
 | `generateProfile` creates & returns saved profile      | Unit        | Ensures that the generateProfile method generates and returns the correct user profile. |
 | `findAllRegular` returns all real user profiles        | Unit        | Ensures that the findAllRegular method returns the correct information when used. |
 | `GET /users` returns correct info & status             | Integration | Ensures that the /user endpoint is reached, it will correctly use the corresponding methods, and return as expected |
@@ -314,6 +314,22 @@ We designed the test for the most main logic of the application, the most import
 |--------------------------------------------------|-----------|---------------|
 | Algorithm weighs user input deterministically    | Unit      | Ensures that the initial part of the algorithm, the weight of the user input, will work in a deterministic way and return correctly as expected. |
 | Algorithm generates complete profile correctly   | Unit      | Ensures that after the weight of the user input, the results are going to be used correctly to generate a user profile in a deterministic way and return correctly as expected. |
+
+### Occupation Module
+
+| Functionality                                    | Test Type | Justification |
+|--------------------------------------------------|-----------|---------------|
+| When the findAll method is used, it must return an array of occupations of type ResponseOccupationDto    | Unit      | Ensures that the findAll method returns the correct information when used. |
+| When the finByName method is used, it must return an occupation according to the name ResponseOccupationDto   | Unit      | Ensures that the findByName method returns the correct information when used. |
+| When the finByName method is used with a non-existing name, it must return a message saying that the occupation was not found    | Unit      | Ensures that the findByName method returns the correct information when used. |
+
+### OccupationCategory Module
+
+| Functionality                                    | Test Type | Justification |
+|--------------------------------------------------|-----------|---------------|
+|When the findAll method is used, it must return an array of occupationsCategories of type ResponseOccupationCategoryDto    | Unit      | Ensures that the findAll method returns the correct information when used. |
+| When the finByName method is used, it must return an occupationCategory according to the name ResponseOccupationCategoryDto   | Unit      | Ensures that the findByName method returns the correct information when used. |
+| When the finByName method is used with a non-existing name, it must return a message saying that the occupationCategory was not found     | Unit      | Ensures that the findByName method returns the correct information when used. |
 
 ---
 
