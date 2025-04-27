@@ -113,4 +113,69 @@ Last week we present the MVP for sprint 1 with the product owner and teacher, we
 This week we create the plan for the development of the sprint 2, assigned tasks for each team member, also we started developing some automatic tests
       
 ## What are we going to do next week?
-Nest week we plan on developing more tests and start redefining functionalities based on the feedback and the product owner's view
+Next week we plan on developing more tests and start redefining functionalities based on the feedback and the product owner's view
+
+
+# Weekly 8
+> 24/03/25 - 30/03/25
+
+## What did we do last week?
+Last week, we focused on developing and running automatic and integration tests We verified that the different components of the application worked properly together and corrected several issues detected during the process.
+
+## What did we do this week?
+This week, we continued refining our test cases, ensuring they covered critical paths and edge cases. 
+
+## What are we going to do next week?
+Next week, we will begin the development of the administration panel, where admins will be able to manage users.
+
+# Weekly 9
+> 31/03/25 - 06/04/25
+
+## What did we do last week?
+Last week, we started the development of the administration panel, creating its structure and connecting it with the backend services. We prioritized user management functionalities first.
+
+## What did we do this week?
+This week, we finalized the main components of the administration panel, including the HTTP operations. We also focused on user interface improvements to ensure a better experience.
+
+## What are we going to do next week?
+Next week, we will move on to building the editing panel for regular users to manage their personal information.
+
+# Weekly 10
+> 07/04/25 - 13/04/25
+
+## What did we do last week?
+Last week, we worked on creating the editing panel, where users can update their profile and personal data. We implemented forms with validations and connected them with the backend.
+
+## What did we do this week?
+This week, we completed the editing panel functionalities and ensured that changes were properly reflected in the database. We also tested the panel.
+
+
+## What are we going to do next week?
+Next week, we will integrate an email notification system for user suggestions.
+
+# Weekly 11
+> 14/04/25 - 20/04/25
+
+## What did we do last week?
+Last week, we focused on implementing the email sending functionality within the application. We integrated a mailing service and created templates for user notifications.
+
+## What did we do this week?
+This week, we tested and improve the email flows for different scenarios.
+
+## What are we going to do next week?
+Next week, we plan to finish and present our sprint
+
+# Weekly 12
+> 25/04/25 - 27/04/25
+
+## What did we do last week?
+Last week, we prepared the final adjustments for the sprint, including functionalities and reviewing documentation to ensure everything was ready for the client presentation.
+
+## What did we do this week?
+This week, we successfully delivered the sprint presentation to the client. We also gathered valuable feedback for future improvements.
+
+## What are we going to do next week?
+Next week, we will analyze the client’s feedback in detail and start planning the tasks for the next sprint, prioritizing the new requirements and improvements suggested during the presentation.
+
+
+
