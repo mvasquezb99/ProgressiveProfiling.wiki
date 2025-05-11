@@ -166,7 +166,7 @@ This week, we tested and improve the email flows for different scenarios.
 Next week, we plan to finish and present our sprint
 
 # Weekly 12
-> 25/04/25 - 27/04/25
+> 21/04/25 - 27/04/25
 
 ## What did we do last week?
 Last week, we prepared the final adjustments for the sprint, including functionalities and reviewing documentation to ensure everything was ready for the client presentation.
@@ -177,5 +177,52 @@ This week, we successfully delivered the sprint presentation to the client. We a
 ## What are we going to do next week?
 Next week, we will analyze the client’s feedback in detail and start planning the tasks for the next sprint, prioritizing the new requirements and improvements suggested during the presentation.
 
+# Weekly 13
+> 28/04/25 - 04/05/25
+
+## What did we do last week?
+Last week, we presented the sprint progress to the product owner and received feedback from him.
+
+## What did we do this week?
+This week, we planned and started the tasks for the last sprint. We also implemented the PostHog feature to capture the users' interactions with key components of the page. Finally, we created the Magneto demo page to use PostHog on it.
+
+## What are we going to do next week?
+Next week, we are going to implement PostHog events to gather information while the user is navigating through the demo and use that data to update the user profile preferences. We also plan to find people to conduct the tests.
+
+# Weekly 14
+> 05/05/25 - 11/05/25
+
+## What did we do last week?
+Last week, we planned and started the tasks for the last sprint. We also implemented the PostHog feature to capture the users' interactions with key components of the page. Finally, we created the Magneto demo page to use PostHog on it.
+
+## What did we do this week?
+This week, we implemented new PostHog events and used this information to update the user profile preferences. We also conducted tests with different people.
+
+## What are we going to do next week?
+Next week, we plan to make the final corrections and present the last sprint to receive feedback from the teacher.
+
+# Weekly 15
+> 12/05/25 - 18/05/25
+
+## What did we do last week?
+Last week, we implemented new PostHog events and used this information to update the user profile preferences. We also conducted tests with different people.
+
+## What did we do this week?
+This week, we applied the corrections suggested by the teacher and finished refining the final details of the project.
+
+## What are we going to do next week?
+Next week, we plan to present the final delivery to the product owner.
+
+# Weekly 16
+> 19/05/25 - 25/05/25
+
+## What did we do last week?
+Last week, we applied the corrections suggested by the teacher and finished refining the final details of the project.
+
+## What did we do this week?
+This week, we presented the final version of the project to the product owner and officially concluded the project for this semester.
+
+## What are we going to do next week?
+Next week, no further development is planned, as the project has been completed.
 
 
