@@ -235,6 +235,11 @@ For this projection we stipulate that half of the clients use Basic subscription
 | 11    | 30                    | $30,000,000         | $21,500,000 + $175,000 × 5       | $7,625,000                  |
 | 12    | 35                    | $34,800,000         | $21,500,000 + $175,000 × 5       | $12,425,000                 |
 
+The data of hosting comes from de AWS calculator: https://calculator.aws/#/estimate
+For our estimation we would use this maching c6g.4xlarge, has this characteristics: 
+
+Arquitectura ARM (Graviton2), vCPU 16 , RAM 35 Gbits. This has a cost of 190 dolars aproximately.
+
 
 ### 9. Balance
 
