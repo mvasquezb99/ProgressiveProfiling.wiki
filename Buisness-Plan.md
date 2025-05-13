@@ -243,3 +243,44 @@ Balance
 Our company has projected steady growth over the course of a year. According to the annual projection, we will start with an initial revenue of $1,200,000 and expenses of $21,675,000, which will generate significant initial losses. However, as we increased the number of customers and subscriptions to our services, the gap between revenue and expenses progressively narrowed. In the ninth month, with 20 accumulated customers that we project, we managed to approach the break-even point with a minimal loss of $2,200,000. Finally, in the tenth month, after reaching 25 possible customers, we will generate $25,200,000 in revenue, we surpassed the break-even threshold, earning a profit of $2,825,000. From this point on, profits grew steadily, reaching $12,425,000 at the end of the year with 35 clients. This analysis shows that, with the expansion of our subscriber base, our business model became profitable after the tenth month.
 
 
+### 10 Risk Analysis
+
+Despite the great potential of our Progressive Profiling service, the project is exposed to several types of risks that must be carefully managed. Market risks involve the possibility of low adoption due to changes in customer preferences or the emergence of more aggressive competitors. Operational risks include delays in development, challenges in integrating with client platforms, or difficulties in scaling our service efficiently. Financial risks arise from the need to maintain liquidity during the initial stages, especially if client acquisition is slower than expected. Finally, technological risks are related to the rapid evolution of data privacy regulations and the constant need to update our algorithms to stay competitive and secure.
+
+### Market Risks:
+
+Adoption Resistance: Medium sized companies may be reluctant to integrate new profiling solutions due to fears related to user privacy or existing system disruptions.
+
+Competition Pressure: Global personalization platforms may introduce lighter, cheaper versions that could compete directly with our offer.
+
+Scalability Challenges: While local deployment may succeed, scaling to larger markets (e.g., social networks like Facebook or TikTok) demands massive technical, financial, and organizational capacity.
+
+### Operational Risks:
+
+Integration Complexity: Each client may have different systems and databases; adapting the platform efficiently without causing compatibility issues will be a critical technical challenge.
+
+Algorithm Efficiency: Failure to correctly predict or adjust user profiling could decrease platform trust and lead to bad user experiences, undermining the service's value.
+
+Data Privacy and Compliance: Increasing regulations (e.g., GDPR, Colombian data protection law Habeas Data) could impose compliance burdens or legal risks if user data is not managed properly.
+
+### Financial Risks:
+
+Cash Flow Dependency: Early stage revenue will depend heavily on acquiring and retaining initial clients like Magneto. If Magneto or similar clients face financial troubles or switch services, the impact could be severe to our business.
+
+Development Costs: Continuous investment in research or development to refine algorithms and system optimization could strain financial resources without guaranteed returns.
+
+### Technological Risks:
+
+Security Breaches: Given the sensitivity of user profiling data, breaches could have devastating reputational and legal consequences.
+
+Obsolescence: Rapid technological change in AI and data analytics might render current solutions outdated faster than expected.
+
+### Conclusion and Project Viability
+
+The project to offer Progressive Profiling services through a personalized, agile, and cost-effective platform addresses a real and growing need in the digital market: personalized user experiences. With an initial focus on medium-sized companies like Magneto Empleos, the business model is logical, scalable, and grounded in measurable user engagement improvements. The team brings complementary skills in technology and management, and the solution is designed to integrate flexibly across industries such as e-commerce, education, and digital recruitment. The competitive advantages we offer like automation, flexibility, and affordability are clear in the local market context. However, to ensure long term viability, the company must proactively manage privacy compliance, security, international scalability, and competitive differentiation. Establishing strong legal frameworks for data use, continuous improvement of algorithmic efficiency, and building partnerships will be key.
+
+In conclusion, the project is viable and has high potential for success in the short and medium term, especially in the Colombian and Latin American markets. Expansion into global platforms will be achievable with strategic reinvestment of initial profits, securing strategic partnerships, and continuously innovating the product to stay ahead of technological and regulatory changes.
+
+
+
+
