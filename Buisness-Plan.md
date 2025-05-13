@@ -238,7 +238,7 @@ For this projection we stipulate that half of the clients use Basic subscription
 The data of hosting comes from de AWS calculator: https://calculator.aws/#/estimate
 For our estimation we would use this maching c6g.4xlarge, has this characteristics: 
 
-Arquitectura ARM (Graviton2), vCPU 16 , RAM 35 Gbits. This has a cost of 190 dolars aproximately.
+Arquitecture ARM (Graviton2), vCPU 16 , RAM 35 Gbits. This has a cost of 190 dolars aproximately.
 
 
 ### 9. Balance
