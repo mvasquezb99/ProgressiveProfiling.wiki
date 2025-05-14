@@ -17,6 +17,9 @@
 ## Usability tests results
 
 ## User guide
+![image](https://github.com/user-attachments/assets/1ac20e61-5c7e-4fdb-8647-dcd50f6a80c9)
+
+[Document here!](https://drive.google.com/file/d/1rtdts8qGU_4dkhz6x1gy6JfJjxl3xHNX/view?usp=sharing)
 
 ## Deployment
 
@@ -31,4 +34,5 @@ This architecture diagram illustrates a cloud-based system deployed on AWS EC2 i
 
 All components are within a shared VPC, allowing internal communication between services and databases.
 
+IP address: 50.17.245.31
 
