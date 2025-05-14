@@ -58,6 +58,20 @@
 - Every participant reported being satisfied with how the forms worked.
 - Each user was sent a form to rate their experience with the application.
 
+#### Form of satisfaction results
+
+![Captura de pantalla (156)](https://github.com/user-attachments/assets/877fa5e5-e820-46f6-8698-aceb9ffca369)
+![Captura de pantalla (157)](https://github.com/user-attachments/assets/2f32545f-5fe4-4233-82e5-ddce884a913f)
+![Captura de pantalla (158)](https://github.com/user-attachments/assets/7943b9cc-ef9d-4c36-bfb9-f0b115accf79)
+![Captura de pantalla (159)](https://github.com/user-attachments/assets/ef4130b5-4a2c-4cfa-b88b-ea223367a61c)
+
+#### Metrics Table
+
+![Captura de pantalla (160)](https://github.com/user-attachments/assets/ce35b409-edae-4234-8599-3cc2fe1c3f0b)
+![Captura de pantalla (161)](https://github.com/user-attachments/assets/2f6a9759-16ae-4af5-b876-d41139cf02cf)
+
+
+
 ### Proof of the sessions with the users.
 
 ![image](https://github.com/user-attachments/assets/0d84a23d-6145-44f0-8020-a9344c827f7d)
