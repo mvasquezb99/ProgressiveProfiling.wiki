@@ -18,37 +18,37 @@
 
 ### Task 1 Conclusions
 
-### Effectiveness
+#### Effectiveness
 - All participants completed the task **(100 %)**.  
 - **56 %** finished without any moderator intervention.  
 - The remaining **44 %** needed minor assistance to continue.  
 - UI issues occurred in **44 %** of the sessions, indicating the final form needs improvement.  
 
-### Efficiency
+#### Efficiency
 - Average completion time: **230 seconds**, likely due to UI errors or limited familiarity.  
 - Participants took **170 seconds** longer, on average, than the expert.  
 
-## Task 2 Conclusions
+### Task 2 Conclusions
 
-### Effectiveness
+#### Effectiveness
 - All participants completed the task **(100 %)**.  
 - Every participant finished without errors.  
 - No one required assistance.  
 - There were **no UI failures**.  
 
-### Efficiency
+#### Efficiency
 - **Average completion time:** 35 seconds.  
 - Participants took **25 seconds** longer, on average, than the expert.  
   
-## Task 3 Conclusions
+### Task 3 Conclusions
 
-### Effectiveness
+#### Effectiveness
 - All participants completed the task **(100 %)**.  
 - Every participant finished without errors.  
 - No one required assistance.  
 - **No UI failures** were reported.  
 
-### Efficiency
+#### Efficiency
 - **Average completion time:** 21 seconds.  
 - Participants took **11 seconds** longer, on average, than the expert.  
 
