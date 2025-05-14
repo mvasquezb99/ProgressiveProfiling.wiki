@@ -16,6 +16,56 @@
 
 ## Usability tests results
 
+### Task 1 Conclusions
+
+### Effectiveness
+- All participants completed the task **(100 %)**.  
+- **56 %** finished without any moderator intervention.  
+- The remaining **44 %** needed minor assistance to continue.  
+- UI issues occurred in **44 %** of the sessions, indicating the final form needs improvement.  
+
+### Efficiency
+- Average completion time: **230 seconds**, likely due to UI errors or limited familiarity.  
+- Participants took **170 seconds** longer, on average, than the expert.  
+
+## Task 2 Conclusions
+
+### Effectiveness
+- All participants completed the task **(100 %)**.  
+- Every participant finished without errors.  
+- No one required assistance.  
+- There were **no UI failures**.  
+
+### Efficiency
+- **Average completion time:** 35 seconds.  
+- Participants took **25 seconds** longer, on average, than the expert.  
+  
+## Task 3 Conclusions
+
+### Effectiveness
+- All participants completed the task **(100 %)**.  
+- Every participant finished without errors.  
+- No one required assistance.  
+- **No UI failures** were reported.  
+
+### Efficiency
+- **Average completion time:** 21 seconds.  
+- Participants took **11 seconds** longer, on average, than the expert.  
+
+---
+
+### Overall Satisfaction
+- Every participant reported being satisfied with how the forms worked.
+- Each user was sent a form to rate their experience with the application.
+
+### Proof of the sessions with the users.
+
+![image](https://github.com/user-attachments/assets/0d84a23d-6145-44f0-8020-a9344c827f7d)
+![image](https://github.com/user-attachments/assets/ea857893-3443-48f5-93ee-8a233a26253a)
+![image](https://github.com/user-attachments/assets/6480a620-2b9d-4ece-8227-724b7739ea28)
+
+ 
+
 ## User guide
 ![image](https://github.com/user-attachments/assets/1ac20e61-5c7e-4fdb-8647-dcd50f6a80c9)
 
